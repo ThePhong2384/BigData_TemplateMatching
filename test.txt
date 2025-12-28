@@ -1,0 +1,6 @@
+C:\Templatematching\query_images\Easy_3_1.jpg
+C:\Templatematching\query_images\Easy_3_2.jpg
+C:\Templatematching\query_images\Easy_8_0.jpg
+C:\Templatematching\query_images\Easy_8_1.jpg
+C:\Templatematching\query_images\Easy_20_0.jpg
+C:\Templatematching\query_images\Easy_20_1.jpg

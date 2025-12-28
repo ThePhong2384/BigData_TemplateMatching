@@ -1,0 +1,13 @@
+# Bo qua moi truong ao
+tmr_env/
+
+# Bo qua model lon
+*.pth
+
+# File rac Python
+__pycache__/
+*.pyc
+
+# Folder IDE
+.vscode/
+.idea/
